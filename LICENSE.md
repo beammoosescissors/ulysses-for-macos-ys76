@@ -1,4 +1,4 @@
-
+Enhance Ulysses for macOS with secure Ulysses for macOS Plugin | task automation + real-time editing, the #1 plugin. Includes task automation and real-time editing for a smoother
 
 
 
